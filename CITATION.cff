@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you cite this report or its frozen 2027 forecast ledger, please cite it as below."
+title: "Paper Shields: Pathsnote's 2026 Review of Global Strategic, Risk, and Tech-Geopolitical Communication, with Ten 2027 Forecasts"
+authors:
+  - name: "Pathsnote Consultancy"
+version: "1.0.0"
+date-released: "2026-12-30"
+url: "https://www.pathsnote.com"
+repository-code: "https://github.com/pathsnote/paper-shields-2026-2027"
+license: "CC-BY-4.0"
+keywords:
+  - strategic communication
+  - crisis governance
+  - executive risk
+  - tech geopolitics
+  - verifiable forecasting
+  - Brier score

@@ -1,0 +1,17 @@
+﻿section,metric_name,value,unit,verified_definition
+Compendium,Institutional escalation chains,15,cases,10 escalated to sanctions/demotions/recalls/hearings (66.7%); fastest 3 days; all 5 cured cases submitted auditable written remediation
+Vol_I,Cross-platform trending attention monitor,1302500,records,"4,013 assessable topics; single-topic median half-life 1.0 day"
+Vol_I,Same-brand 24h cross-topic rebound (Product Safety),68.2,percent,Highest brand rebound rate across seven issue categories
+Vol_I,Same-brand 24h cross-topic rebound (Executive Disputes),62.5,percent,Second-highest brand rebound rate
+Vol_I,Global corporate crisis archive (2026),149,cases,"Regulatory/legal 36 (24.2%), safety/recalls 35 (23.5%), outages 35 (23.5%) = 71.1%; executive missteps 100% (7/7) 14-day escalation"
+Vol_I,Minute-lag response posture: Aggressive denial / legal threat,72.7,percent,14-day escalation rate; median 5-day max drawdown -9.21%
+Vol_I,Minute-lag response posture: Candid factual disclosure & fix,50.0,percent,14-day escalation rate; median 5-day max drawdown -4.65%
+Vol_I,20-trading-day valuation divergence (130 listed windows),-5.24,percent,Escalated crises (-6.38% market-adjusted) vs single-wave cures -0.34% (after absorbing -0.89% vs -0.25% Day-1 dip)
+Vol_II,US Congressional tech hearings (2024-2026 national security share),54.5,percent,39 total US appearances (1998-2026) + 16 verified non-US hearings across 7 jurisdictions (55 total)
+Vol_II,Anonymized executive speech risk taxonomy,168,statements,Authority overreach 23.2% (39) and mission drift 23.2% (39) outrank emotional venting 18.5% (31)
+Vol_II,Executive governance decoupling 5-day abnormal return gap,+8.24,percentage_points,Across 50 listed executive events: high decoupling +2.61% vs low decoupling -5.63%
+Vol_III,"Balanced-panel statutory risk filings (35 tech leaders, 2022-2026)",3450600,words,175 annual filings; explicit China mentions -7.2%; Export Control & Tariff clauses both 2.48x; AI compute clauses 13.37x
+Vol_III,US four-agency China & tech-control filings (2026),592,filings,"37.1% of 1,596 filings across BIS, Treasury, DoD, and USTR"
+Vol_III,Global six-region verified regulatory actions (2026),51,actions,EV (+121%) and AI compute (+96%) lead sectoral filing-clause surges
+Vol_III,Cross-market messaging credibility split (20 claims),-70,points,Max credibility drop for domestic triumphalist claims overseas; auditable physical/legal isolation gains +43 points (88 ASEAN / 85 US-EU)
+Vol_IV,2027 verifiable forecasts & statutory calendar,10,forecasts,Top risks: F10 misleading-denial penalties (62%) and F01 BIS remote-compute spillover (58%); 16 confirmed 2027 effective dates; Jan 2028 public Brier Score audit
