@@ -2,8 +2,11 @@
 
 **Publisher:** Pathsnote Consultancy Limited (循点咨询)  
 **Offices:** Shanghai · Hong Kong · Guangzhou  
-**Publication Date:** December 2026  
-**Official Web Edition:** https://www.pathsnote.com  
+**Publication Date:** December 30, 2026  
+**Official Web Edition (EN):** https://pathsnote.com/research/reports/cmy9qx1uf011xow6d7tywx8j3  
+**Official Web Edition (ZH):** https://pathsnote.com/research/reports/cmy9qvh93010row6dqdhiwaqz  
+**Companion Film (YouTube `@Pathsnote`):** https://youtu.be/k_NEujIx6Jw  
+**Print Edition Request Form (ZH/EN):** https://pathsnote.feishu.cn/share/base/form/shrcnQFmE15yAivPjZTcQPOL1Og  
 **Contact:** contact@pathsnote.com  
 
 ---
